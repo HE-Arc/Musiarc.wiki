@@ -1,44 +1,38 @@
 # Conception
 
+Le but de ce projet est de réaliser un site permettant d'écouter de la musique.
+
 ## Fonctionnalités
 
-Le but de ce projet est de réaliser un site permettant d'écouter de la musique. Composé de musique uploader par les utilisateurs, les visiteurs doivent néanmoins d'inscrire pour pouvoir écouter les morceaux.
+Le site est composé de musiques uploader par les utilisateurs. Pour pouvoir écouter les morceaux, les utilisateurs doivent d'inscrire.
 
-Les visiteurs :
+Une fois cette étape effectuée, il pourra aussi ajouter de nouveau morceau et y mettre des informations supplémentaire( nom du chanteur, catégorie, ... ). Il peut le modifier ( reuploader ans le cas ou il s'est trompé ) ou le supprimer,
 
-* S'inscrire
+Si un morceau lui plait, il pourra l'ajouter à sa liste de  
 
-Les utilisateurs :
 
-* Login
+Fichiers audios:
+* Ajouter  
+* Description du fichier
+* Supprimer  
+* Modifier/Écraser  
+* Lire
+* Mettre en favori
+* Commenter
+* Voter  
+* Rechercher
 
-* Modifier son profil,
+User:
+* Inscription obligatoire/Ajouter
+* Supprimer 
+* Modifier (Profil)  
+* Voir un profil
+* Rechercher
 
-* Écouter la musique
+Admin: 
+Comme pour un user mais accès aux droits de tous les users  
 
- * Mettre en favori,
-
- * Attribuer une note,
-
- * Mettre en commentaire,
-
-* Gestion de sa musique 
-
- * Ajouter un nouveau morceau,
-
- * Écrire la description du morceau ( nom du chanteur, catégorie, ... ),
-
- * Supprimer un morceau
-
- * Modifier,
-
-* Rechercher un morceau.
-
-Les administrateurs :
-
-* Gérer les comptes des utilisateurs,
-
-En options :
+Options:
 * Playlist
 
 
